@@ -9,7 +9,8 @@ body {
 }
 
 /* =========================================================
-   AREA KREASI CSS TAMBAHAN
-   Kamu bebas menambahkan aturan CSS sendiri di bawah sini
-   (Contoh: efek smooth scroll, warna background kustom, dll)
+   Mengatur perilaku scroll untuk transisi yang lebih halus
    ========================================================= */
+html {
+  scroll-behavior: smooth;
+}

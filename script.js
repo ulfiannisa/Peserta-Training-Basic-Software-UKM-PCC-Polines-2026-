@@ -16,5 +16,16 @@ mobileLinks.forEach(function (link) {
 });
 
 // =========================================================
-// Tulis kode JavaScript tambahan kamu di bawah baris ini
+// const elemenTahun = document.getElementById("tahun");
+if (elemenTahun) {
+  elemenTahun.textContent = new Date().getFullYear();
+}
+
+const tombolSapa = document.getElementById("btnSapa");
+
+if (tombolSapa) {
+  tombolSapa.addEventListener("click", function () {
+    alert("Halo! Selamat datang di portofolio saya.");
+  });
+}
 // =========================================================
